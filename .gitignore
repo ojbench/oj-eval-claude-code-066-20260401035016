@@ -3,3 +3,7 @@ CMakeCache.txt
 cmake_install.cmake
 code
 *.o
+test1
+test2
+problem/test1
+problem/test2
